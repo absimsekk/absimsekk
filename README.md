@@ -23,9 +23,9 @@ against a laboratory rig, and build the software that puts those models to work.
 <table>
 <tr>
 <td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/cards/thumb-compressor-cfd-dark.png"><img src="media/cards/thumb-compressor-cfd.png" alt="Velocity field in the compressor cylinder during the stroke" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/cards/thumb-compressor-cfd-dark.png"><img src="media/cards/thumb-compressor-cfd.png" alt="Temperature in the two-stage compressor: cylinders, check-valve bodies and interstage pipe" width="100%"></picture>
 <p><a href="https://github.com/astralisxx/reciprocating-compressor-cfd"><b>Reciprocating compressor CFD</b></a><br>
-MSc thesis work: transient 3-D dynamic-mesh CFD of a high-pressure nitrogen compressor cylinder, with check-valve dynamics and wall heat transfer in C UDFs.</p>
+Transient 3-D CFD of the whole two-stage nitrogen booster to 690 bar in OpenFOAM, compared with its digital twin; grew out of my MSc thesis CFD in ANSYS Fluent.</p>
 </td>
 <td width="33%" valign="top">
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/cards/thumb-check-valve-dark.png"><img src="media/cards/thumb-check-valve.png" alt="Velocity in the gap of a ball check valve" width="100%"></picture>
