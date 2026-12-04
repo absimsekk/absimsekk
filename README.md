@@ -22,17 +22,24 @@ against a laboratory rig, and build the software that puts those models to work.
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/cards/thumb-compressor-cfd-dark.png"><img src="media/cards/thumb-compressor-cfd.png" alt="Temperature in the two-stage compressor: cylinders, check-valve bodies and interstage pipe" width="100%"></picture>
 <p><a href="https://github.com/astralisxx/reciprocating-compressor-cfd"><b>Reciprocating compressor CFD</b></a><br>
 Transient 3-D CFD of the whole two-stage nitrogen booster to 690 bar in OpenFOAM, compared with its digital twin; grew out of my MSc thesis CFD in ANSYS Fluent.</p>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/cards/thumb-twin-vs-cfd-dark.png"><img src="media/cards/thumb-twin-vs-cfd.png" alt="Streamlines through the two-stage booster while gas moves between the stages, with the stage-1 gas temperature of the digital twin and the CFD" width="100%"></picture>
+<p><a href="https://github.com/astralisxx/booster-twin-vs-cfd"><b>Digital twin vs CFD</b></a><br>
+The two-stage booster computed twice, by its 0-D digital twin and by the 3-D CFD: temperature, pressure and gas flow over one crank revolution, compared zone by zone.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/cards/thumb-check-valve-dark.png"><img src="media/cards/thumb-check-valve.png" alt="Velocity in the gap of a ball check valve" width="100%"></picture>
 <p><a href="https://github.com/astralisxx/check-valve-cfd"><b>High-pressure check valves</b></a><br>
 Steady 3-D CFD and flow experiments of the compressor's ball check valves, matched to infer lift and effective flow area.</p>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/cards/thumb-heat-transfer-dark.png"><img src="media/cards/thumb-heat-transfer.png" alt="Temperature field of a finned compressor housing" width="100%"></picture>
 <p><a href="https://github.com/astralisxx/compressor-heat-transfer"><b>Compressor heat transfer</b></a><br>
 Cool-down experiments and conjugate CFD of the finned housings give the wall heat-transfer condition for the 0-D and 3-D models.</p>
