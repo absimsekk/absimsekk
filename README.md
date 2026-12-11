@@ -5,10 +5,7 @@
 
 ## Berkay Şimşek
 
-Chemical engineer (BSc METU 2023, MSc 2026). I model high-pressure reciprocating
-compressors with 3-D CFD (ANSYS Fluent) and 0-D thermodynamic models (MATLAB, Python), test them
-against a laboratory rig, and build the software that puts those models to work.
-
+CFD - Digital twin engineer from METU.(BSc METU 2023, MSc METU 2026). 
 ### How the projects connect
 
 <picture>
