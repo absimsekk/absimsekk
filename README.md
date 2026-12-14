@@ -6,7 +6,7 @@
 ## Berkay Şimşek
 
 CFD - Digital twin engineer from METU. (BSc METU 2023, MSc METU 2026). 
-### How the projects connect
+### My MSc. Thesis on high-pressure reciprocating compressor (Project diagram)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/pipeline-dark.svg">
@@ -15,7 +15,7 @@ CFD - Digital twin engineer from METU. (BSc METU 2023, MSc METU 2026).
 
 ### Projects
 
-**Compressor research**
+**Compressor work**
 
 <table>
 <tr>
@@ -61,7 +61,7 @@ Desktop app that runs command-line coding agents as a robot crew on an isometric
 </tr>
 </table>
 
-**Other CFD**
+**My other CFD Projects**
 
 <table>
 <tr>
