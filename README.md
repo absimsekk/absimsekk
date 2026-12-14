@@ -5,7 +5,7 @@
 
 ## Berkay Şimşek
 
-CFD - Digital twin engineer from METU.(BSc METU 2023, MSc METU 2026). 
+CFD - Digital twin engineer from METU. (BSc METU 2023, MSc METU 2026). 
 ### How the projects connect
 
 <picture>
