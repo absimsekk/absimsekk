@@ -76,6 +76,15 @@ Resolved 3-D CFD in OpenFOAM of flow and a fast surface reaction on a fine woven
 Cold-flow 3-D CFD in OpenFOAM of a planar gliding-arc plasma reactor: how much gas bypasses the electrodes, with particle-tracking residence times.</p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/cards/thumb-impinging-jet-dark.png"><img src="media/cards/thumb-impinging-jet.png" alt="Helium jet pressing a dimple into a dish of water, with the gas and water speed and the circulation cells in the water" width="100%"></picture>
+<p><a href="https://github.com/astralisxx/impinging-jet-cfd"><b>Helium jet on water</b></a><br>
+Sharp-interface, deforming-mesh CFD in OpenFOAM of a laminar helium jet pressing a dimple into water, run to 15 s and checked against a COMSOL reference model.</p>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 The source code of these projects is private.
